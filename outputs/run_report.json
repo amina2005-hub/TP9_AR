@@ -1,0 +1,25 @@
+{
+  "run_info": {
+    "timestamp": "2026-04-14T17:49:29.756191",
+    "duration_seconds": 3.92,
+    "throughput_events_per_second": 3.31
+  },
+  "processing_stats": {
+    "events_processed": 13,
+    "windows_flushed": 10,
+    "late_accepted": 2,
+    "dropped": 1,
+    "remaining_state_keys": 0,
+    "late_percentage": 15.38,
+    "dropped_percentage": 7.69
+  },
+  "watermark_config": {
+    "window_size_seconds": 60,
+    "allowed_lateness_seconds": 120,
+    "watermark_margin_seconds": 5.0
+  },
+  "final_watermark": {
+    "max_event_time": 1748768575.0,
+    "watermark": 1748768570.0
+  }
+}

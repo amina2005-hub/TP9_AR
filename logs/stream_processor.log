@@ -1,0 +1,59 @@
+2026-04-14 17:49:25 | INFO     | main | ============================================================
+2026-04-14 17:49:25 | INFO     | main | 🚀 Mini Stream Processor IoT - Démarrage
+2026-04-14 17:49:25 | INFO     | main | ============================================================
+2026-04-14 17:49:25 | INFO     | main | Configuration: window=60s, lateness=120s, watermark_margin=5.0s
+2026-04-14 17:49:25 | INFO     | main | 📦 13 événements chargés depuis data\events.json
+2026-04-14 17:49:25 | INFO     | src.checkpoint | 📭 Aucun checkpoint trouvé, démarrage à froid
+2026-04-14 17:49:25 | INFO     | main | ✨ Démarrage à froid
+2026-04-14 17:49:25 | INFO     | src.source | 📤 Source: émis evt-001 (1/13)
+2026-04-14 17:49:25 | INFO     | main | ▶️ Début du traitement des événements...
+2026-04-14 17:49:25 | INFO     | src.metrics | [METRICS] elapsed=0.0s | processed=1 | throughput=100.0 evt/s | avg_latency=27416960.82s | backlog=0 | late=0 | dropped=0 | state_keys=1
+2026-04-14 17:49:25 | INFO     | src.checkpoint | 💾 Checkpoint sauvegardé: checkpoints\state.json (1 clés d'état, 1 événements)
+2026-04-14 17:49:26 | INFO     | src.source | 📤 Source: émis evt-002 (2/13)
+2026-04-14 17:49:26 | INFO     | src.metrics | [METRICS] elapsed=0.3s | processed=2 | throughput=6.6 evt/s | avg_latency=27416957.47s | backlog=0 | late=0 | dropped=0 | state_keys=2
+2026-04-14 17:49:26 | INFO     | src.source | 📤 Source: émis evt-003 (3/13)
+2026-04-14 17:49:26 | INFO     | src.metrics | [METRICS] elapsed=0.6s | processed=3 | throughput=5.0 evt/s | avg_latency=27416948.79s | backlog=0 | late=0 | dropped=0 | state_keys=2
+2026-04-14 17:49:26 | INFO     | src.source | 📤 Source: émis evt-004 (4/13)
+2026-04-14 17:49:26 | INFO     | src.metrics | [METRICS] elapsed=0.9s | processed=4 | throughput=4.4 evt/s | avg_latency=27416941.27s | backlog=0 | late=0 | dropped=0 | state_keys=3
+2026-04-14 17:49:27 | INFO     | src.source | 📤 Source: émis evt-005 (5/13)
+2026-04-14 17:49:27 | INFO     | src.metrics | [METRICS] elapsed=1.2s | processed=5 | throughput=4.1 evt/s | avg_latency=27416932.42s | backlog=0 | late=0 | dropped=0 | state_keys=1
+2026-04-14 17:49:27 | INFO     | src.source | 📤 Source: émis evt-006 (6/13)
+2026-04-14 17:49:27 | INFO     | src.metrics | [METRICS] elapsed=1.5s | processed=6 | throughput=4.0 evt/s | avg_latency=27416924.07s | backlog=0 | late=0 | dropped=0 | state_keys=2
+2026-04-14 17:49:27 | INFO     | src.source | 📤 Source: émis evt-007 (7/13)
+2026-04-14 17:49:27 | INFO     | src.processor | ⚠️ LATE-ACCEPTED evt-007 | lateness=20.0s
+2026-04-14 17:49:27 | INFO     | src.metrics | [METRICS] elapsed=1.8s | processed=7 | throughput=3.9 evt/s | avg_latency=27416928.15s | backlog=0 | late=1 | dropped=0 | state_keys=2
+2026-04-14 17:49:27 | INFO     | src.source | 📤 Source: émis evt-008 (8/13)
+2026-04-14 17:49:27 | INFO     | src.metrics | [METRICS] elapsed=2.1s | processed=8 | throughput=3.8 evt/s | avg_latency=27416920.62s | backlog=0 | late=1 | dropped=0 | state_keys=3
+2026-04-14 17:49:28 | INFO     | src.source | 📤 Source: émis evt-009 (9/13)
+2026-04-14 17:49:28 | INFO     | src.processor | ⚠️ LATE-ACCEPTED evt-009 | lateness=35.0s
+2026-04-14 17:49:28 | INFO     | src.metrics | [METRICS] elapsed=2.4s | processed=9 | throughput=3.7 evt/s | avg_latency=27416925.02s | backlog=0 | late=2 | dropped=0 | state_keys=3
+2026-04-14 17:49:28 | INFO     | src.source | 📤 Source: émis evt-010 (10/13)
+2026-04-14 17:49:28 | INFO     | src.metrics | [METRICS] elapsed=2.7s | processed=10 | throughput=3.7 evt/s | avg_latency=27416916.88s | backlog=0 | late=2 | dropped=0 | state_keys=1
+2026-04-14 17:49:28 | INFO     | src.source | 📤 Source: émis evt-011 (11/13)
+2026-04-14 17:49:28 | WARNING  | src.processor | ❌ DROPPED evt-011 | lateness=360.0s > 120s
+2026-04-14 17:49:28 | INFO     | src.metrics | [METRICS] elapsed=3.0s | processed=11 | throughput=3.6 evt/s | avg_latency=27416948.87s | backlog=0 | late=2 | dropped=1 | state_keys=1
+2026-04-14 17:49:29 | INFO     | src.source | 📤 Source: émis evt-012 (12/13)
+2026-04-14 17:49:29 | INFO     | src.metrics | [METRICS] elapsed=3.3s | processed=12 | throughput=3.6 evt/s | avg_latency=27416938.06s | backlog=0 | late=2 | dropped=1 | state_keys=2
+2026-04-14 17:49:29 | INFO     | src.source | 📤 Source: émis evt-013 (13/13)
+2026-04-14 17:49:29 | INFO     | src.metrics | [METRICS] elapsed=3.6s | processed=13 | throughput=3.6 evt/s | avg_latency=27416927.01s | backlog=0 | late=2 | dropped=1 | state_keys=2
+2026-04-14 17:49:29 | INFO     | src.source | 🏁 Source: flux terminé (13 événements, sentinel envoyé)
+2026-04-14 17:49:29 | INFO     | main | 🏁 Sentinel reçu, fin du flux nominal
+2026-04-14 17:49:29 | INFO     | main.flush | Flush final: 10 fenêtres au total
+2026-04-14 17:49:29 | INFO     | src.checkpoint | 💾 Checkpoint sauvegardé: checkpoints\state.json (0 clés d'état, 13 événements)
+2026-04-14 17:49:29 | INFO     | main | 📁 Export des résultats...
+2026-04-14 17:49:29 | INFO     | src.sink | 📄 Agrégats exportés: outputs\aggregates.csv (10 lignes)
+2026-04-14 17:49:29 | INFO     | src.sink | 📄 JSON exporté: outputs\late_events.json
+2026-04-14 17:49:29 | INFO     | src.sink | 📄 JSON exporté: outputs\dropped_events.json
+2026-04-14 17:49:29 | INFO     | src.sink | 📄 JSON exporté: outputs\run_report.json
+2026-04-14 17:49:29 | INFO     | main | ============================================================
+2026-04-14 17:49:29 | INFO     | main | 📊 RÉSUMÉ FINAL
+2026-04-14 17:49:29 | INFO     | main | ============================================================
+2026-04-14 17:49:29 | INFO     | main |   Événements traités:   13
+2026-04-14 17:49:29 | INFO     | main |   Fenêtres flushées:    10
+2026-04-14 17:49:29 | INFO     | main |   Événements en retard: 2
+2026-04-14 17:49:29 | INFO     | main |   Événements dropés:    1
+2026-04-14 17:49:29 | INFO     | main |   Durée totale:         3.92 secondes
+2026-04-14 17:49:29 | INFO     | main |   Débit moyen:          3.31 evt/s
+2026-04-14 17:49:29 | INFO     | main |   Watermark final:      10:02:50
+2026-04-14 17:49:29 | INFO     | main | ============================================================
+2026-04-14 17:49:29 | INFO     | main | ✅ Pipeline terminé avec succès

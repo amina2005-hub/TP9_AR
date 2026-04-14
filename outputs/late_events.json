@@ -1,0 +1,20 @@
+[
+  {
+    "event_id": "evt-007",
+    "sensor_id": "sensor_A",
+    "event_time": 1748768415.0,
+    "window_end": 1748768460,
+    "watermark": 1748768480.0,
+    "lateness_seconds": 20.0,
+    "reason": "late-accepted"
+  },
+  {
+    "event_id": "evt-009",
+    "sensor_id": "sensor_B",
+    "event_time": 1748768408.0,
+    "window_end": 1748768460,
+    "watermark": 1748768495.0,
+    "lateness_seconds": 35.0,
+    "reason": "late-accepted"
+  }
+]

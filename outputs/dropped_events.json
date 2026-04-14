@@ -1,0 +1,11 @@
+[
+  {
+    "event_id": "evt-011",
+    "sensor_id": "sensor_B",
+    "event_time": 1748768100.0,
+    "window_end": 1748768160,
+    "watermark": 1748768520.0,
+    "lateness_seconds": 360.0,
+    "reason": "too-late"
+  }
+]

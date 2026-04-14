@@ -1,0 +1,10 @@
+{
+  "state": {},
+  "max_event_time": 1748768575.0,
+  "events_processed": 13,
+  "window_size": 60,
+  "allowed_lateness": 120,
+  "watermark_margin": 5.0,
+  "timestamp": 1776185369.7420428,
+  "timestamp_iso": "2026-04-14 17:49:29"
+}
